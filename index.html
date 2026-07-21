@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.4.0/remixicon.css" crossorigin="">
+   <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&family=JetBrains+Mono:wght@300;400;500&display=swap"
+      rel="stylesheet">
+   <link rel="stylesheet" href="style.css">
+   <title>Prathamesh Sahastrabuddhe — Data Scientist</title>
+</head>
+
+<body>
+
+   <!--==================== HEADER ====================-->
+   <header class="header" id="header">
+      <nav class="nav container">
+         <a href="#home" class="nav__logo">P<span>.S</span></a>
+         <div class="nav__menu" id="nav-menu">
+            <ul class="nav__list">
+               <li><a href="#home" class="nav__link active-link">Home</a></li>
+               <li><a href="#about" class="nav__link">About</a></li>
+               <li><a href="#skills" class="nav__link">Skills</a></li>
+               <li><a href="#projects" class="nav__link">Projects</a></li>
+               <li><a href="#research" class="nav__link">Research</a></li>
+               <li><a href="#education" class="nav__link">Education</a></li>
+               <li><a href="#contact" class="nav__link">Contact</a></li>
+            </ul>
+            <div class="nav__close" id="nav-close"><i class="ri-close-line"></i></div>
+         </div>
+         <div class="nav__actions">
+            <button class="theme-toggle" id="theme-toggle" title="Toggle theme">
+               <i class="ri-sun-line"></i>
+            </button>
+            <div class="nav__toggle" id="nav-toggle"><i class="ri-menu-line"></i></div>
+         </div>
+      </nav>
+   </header>
+
+   <!--==================== MAIN ====================-->
+   <main class="main">
+
+      <!--==================== HOME ====================-->
+      <section class="home section" id="home">
+         <div class="home__container container grid">
+            <div class="home__content">
+               <div class="home__label">
+                  <span class="home__label-line"></span>
+                  <span>M.Tech · Data Science · MMCOE, Pune</span>
+               </div>
+               <h1 class="home__title">
+                  Prathamesh<br>
+                  <em>Sahastrabuddhe</em>
+               </h1>
+               <p class="home__description">
+                  Data Analyst with a foundation in full-stack development and programming. Transforming raw data into
+                  actionable insights through EDA, machine learning, and interactive dashboards.
+               </p>
+               <div class="home__buttons">
+                  <a href="#projects" class="btn btn--primary">View Projects</a>
+                  <a href="#contact" class="btn btn--outline">Get in Touch</a>
+               </div>
+               <div class="home__stats">
+                  <div class="stat">
+                     <span class="stat__num">4+</span>
+                     <span class="stat__label">Projects</span>
+                  </div>
+                  <div class="stat__divider"></div>
+                  <div class="stat">
+                     <span class="stat__num">1</span>
+                     <span class="stat__label">Publication</span>
+                  </div>
+                  <div class="stat__divider"></div>
+                  <div class="stat">
+                     <span class="stat__num">2</span>
+                     <span class="stat__label">Certifications</span>
+                  </div>
+               </div>
+            </div>
+            <div class="home__visual">
+               <div class="home__orb"></div>
+               <div class="home__card">
+                  <div class="home__card-header">
+                     <span class="dot dot--red"></span>
+                     <span class="dot dot--yellow"></span>
+                     <span class="dot dot--green"></span>
+                     <span class="card-title">analysis.py</span>
+                  </div>
+                  <div class="home__card-body">
+                     <div class="code-line"><span class="c-purple">import</span> <span class="c-blue">pandas</span> as
+                        pd</div>
+                     <div class="code-line"><span class="c-purple">import</span> <span class="c-blue">numpy</span> as np
+                     </div>
+                     <div class="code-line">&nbsp;</div>
+                     <div class="code-line"><span class="c-green"># EDA + Data Cleaning</span></div>
+                     <div class="code-line"><span class="c-blue">df</span>.<span class="c-yellow">dropna</span>().<span
+                           class="c-yellow">reset_index</span>()</div>
+                     <div class="code-line">&nbsp;</div>
+                     <div class="code-line"><span class="c-blue">model</span>.<span class="c-yellow">fit</span>(X_train,
+                        y_train)</div>
+                     <div class="code-line"><span class="c-green"># accuracy: 97.4%</span> <span class="cursor">|</span>
+                     </div>
+                  </div>
+               </div>
+               <div class="home__badge">
+                  <i class="ri-bar-chart-2-line"></i>
+                  <span>Data Analyst</span>
+               </div>
+            </div>
+         </div>
+         <div class="home__scroll">
+            <a href="#about" class="scroll-down">
+               <span>Scroll</span>
+               <i class="ri-arrow-down-line"></i>
+            </a>
+         </div>
+      </section>
+
+      <!--==================== ABOUT ====================-->
+      <section class="about section" id="about">
+         <div class="about__container container grid">
+            <div class="about__left reveal-left">
+               <div class="about__image-wrap">
+                  <div class="about__image">
+                     <img src="/images/me.png" alt="Prathamesh Sahastrabuddhe">
+                  </div>
+                  <div class="about__exp-badge">
+                     <span class="exp-num">M.Tech</span>
+                     <span class="exp-label">Data Science</span>
+                  </div>
+               </div>
+               <div class="about__skills-list">
+                  <div class="skill-pill">Python</div>
+                  <div class="skill-pill">Pandas</div>
+                  <div class="skill-pill">NumPy</div>
+                  <div class="skill-pill">EDA</div>
+                  <div class="skill-pill">Power BI</div>
+                  <div class="skill-pill">SQL</div>
+                  <div class="skill-pill">Scikit-learn</div>
+                  <div class="skill-pill">Matplotlib</div>
+                  <div class="skill-pill">Seaborn</div>
+               </div>
+            </div>
+            <div class="about__right reveal-right">
+               <div class="section__tag">About Me</div>
+               <h2 class="section__title">Driven by data,<br><em>guided by curiosity</em></h2>
+               <p class="about__text">
+                  I'm Prathamesh, an M.Tech student specialising in Data Science at MMCOE, Pune. I hold a B.E. in
+                  Computer Science from DRGITR, Amravati, and my passion lies in transforming messy, raw datasets into
+                  clear, actionable insights.
+               </p>
+               <p class="about__text">
+                  I'm proficient in the complete EDA pipeline — from data cleaning and transformation to visualisation
+                  and reporting — with hands-on experience building end-to-end interactive Power BI dashboards and
+                  machine learning classification models.
+               </p>
+               <div class="about__info-grid">
+                  <div class="info-item">
+                     <i class="ri-graduation-cap-line"></i>
+                     <div>
+                        <strong>M.Tech in Data Science</strong>
+                        <span>MMCOE, Pune (2025–2027)</span>
+                     </div>
+                  </div>
+                  <div class="info-item">
+                     <i class="ri-map-pin-line"></i>
+                     <div>
+                        <strong>Pune, India</strong>
+                        <span>Open to Remote / Hybrid</span>
+                     </div>
+                  </div>
+                  <div class="info-item">
+                     <i class="ri-bar-chart-box-line"></i>
+                     <div>
+                        <strong>Data Analytics</strong>
+                        <span>EDA & Visualisation</span>
+                     </div>
+                  </div>
+                  <div class="info-item">
+                     <i class="ri-article-line"></i>
+                     <div>
+                        <strong>Research Published</strong>
+                        <span>TANZ Journal, May 2025</span>
+                     </div>
+                  </div>
+               </div>
+               <div class="about__cta">
+                  <a href="mailto:prathameshsahastrabuddhe2003@gmail.com" class="btn btn--primary">Contact Me <i
+                        class="ri-mail-line"></i></a>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== SKILLS ====================-->
+      <section class="skills section" id="skills">
+         <div class="container">
+            <div class="section__header reveal-up">
+               <div class="section__tag">Expertise</div>
+               <h2 class="section__title">Technical <em>Skills</em></h2>
+               <p class="section__subtitle">Tools and technologies I work with</p>
+            </div>
+            <div class="skills__grid reveal-up">
+
+               <div class="skills__category">
+                  <div class="skills__cat-header">
+                     <div class="skills__cat-icon"><i class="ri-code-s-slash-line"></i></div>
+                     <h3 class="skills__cat-title">Languages</h3>
+                  </div>
+                  <div class="skills__tags">
+                     <span class="skill-tag">Python</span>
+                     <span class="skill-tag">Java</span>
+                     <span class="skill-tag">C++</span>
+                     <span class="skill-tag">C</span>
+                  </div>
+               </div>
+
+               <div class="skills__category">
+                  <div class="skills__cat-header">
+                     <div class="skills__cat-icon"><i class="ri-database-line"></i></div>
+                     <h3 class="skills__cat-title">Data Analysis</h3>
+                  </div>
+                  <div class="skills__tags">
+                     <span class="skill-tag">NumPy</span>
+                     <span class="skill-tag">Pandas</span>
+                     <span class="skill-tag">EDA</span>
+                     <span class="skill-tag">Data Cleaning</span>
+                     <span class="skill-tag">Scikit-learn</span>
+                  </div>
+               </div>
+
+               <div class="skills__category">
+                  <div class="skills__cat-header">
+                     <div class="skills__cat-icon"><i class="ri-bar-chart-2-line"></i></div>
+                     <h3 class="skills__cat-title">Visualisation</h3>
+                  </div>
+                  <div class="skills__tags">
+                     <span class="skill-tag">Matplotlib</span>
+                     <span class="skill-tag">Seaborn</span>
+                     <span class="skill-tag">Power BI</span>
+                     <span class="skill-tag">Excel</span>
+                  </div>
+               </div>
+
+               <div class="skills__category">
+                  <div class="skills__cat-header">
+                     <div class="skills__cat-icon"><i class="ri-server-line"></i></div>
+                     <h3 class="skills__cat-title">Databases</h3>
+                  </div>
+                  <div class="skills__tags">
+                     <span class="skill-tag">MySQL</span>
+                     <span class="skill-tag">PostgreSQL</span>
+                  </div>
+               </div>
+
+            </div>
+         </div>
+      </section>
+
+      <!--==================== PROJECTS ====================-->
+      <section class="projects section" id="projects">
+         <div class="container">
+            <div class="section__header reveal-up">
+               <div class="section__tag">Portfolio</div>
+               <h2 class="section__title">Selected <em>Projects</em></h2>
+               <p class="section__subtitle">Data science & analytics work from my portfolio</p>
+            </div>
+            <div class="projects__filters reveal-up">
+               <button class="filter-btn active" data-filter="all">All</button>
+               <button class="filter-btn" data-filter="ml">Machine Learning</button>
+               <button class="filter-btn" data-filter="eda">EDA</button>
+               <button class="filter-btn" data-filter="viz">Visualisation</button>
+            </div>
+            <div class="projects__grid">
+
+               <article class="project-card reveal-up" data-category="viz">
+                  <div class="project-card__header">
+                     <div class="project-card__icon"><i class="ri-bar-chart-grouped-line"></i></div>
+                     <div class="project-card__links">
+                        <a href="#" title="GitHub"><i class="ri-github-line"></i></a>
+                        <a href="#" title="Live Demo"><i class="ri-external-link-line"></i></a>
+                     </div>
+                  </div>
+                  <h3 class="project-card__title">Airbnb Performance Dashboard</h3>
+                  <p class="project-card__desc">Interactive Power BI dashboard analysing Airbnb listing data to uncover
+                     pricing trends, occupancy patterns, and host performance metrics. Cleaned and transformed raw data
+                     to derive insights on revenue distribution and geographic demand.</p>
+                  <div class="project-card__tags">
+                     <span>Power BI</span><span>Data Cleaning</span><span>EDA</span><span>Excel</span>
+                  </div>
+                  <div class="project-card__metric">
+                     <span class="metric-val">End-to-End</span>
+                     <span class="metric-label">Dashboard</span>
+                  </div>
+               </article>
+
+               <article class="project-card reveal-up" data-category="eda">
+                  <div class="project-card__header">
+                     <div class="project-card__icon"><i class="ri-ship-line"></i></div>
+                     <div class="project-card__links">
+                        <a href="#" title="GitHub"><i class="ri-github-line"></i></a>
+                        <a href="#" title="Live Demo"><i class="ri-external-link-line"></i></a>
+                     </div>
+                  </div>
+                  <h3 class="project-card__title">Titanic Survival EDA</h3>
+                  <p class="project-card__desc">Exploratory data analysis on the Titanic dataset using Python. Cleaned
+                     and preprocessed passenger data, handled missing values, and created visualisations to uncover
+                     survival patterns by gender, class, and age.</p>
+                  <div class="project-card__tags">
+                     <span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span>
+                  </div>
+                  <div class="project-card__metric">
+                     <span class="metric-val">EDA</span>
+                     <span class="metric-label">Deep Dive</span>
+                  </div>
+               </article>
+
+               <article class="project-card reveal-up" data-category="ml">
+                  <div class="project-card__header">
+                     <div class="project-card__icon"><i class="ri-heart-pulse-line"></i></div>
+                     <div class="project-card__links">
+                        <a href="#" title="GitHub"><i class="ri-github-line"></i></a>
+                        <a href="#" title="Live Demo"><i class="ri-external-link-line"></i></a>
+                     </div>
+                  </div>
+                  <h3 class="project-card__title">Heart Disease Analysis</h3>
+                  <p class="project-card__desc">EDA and classification on a clinical heart disease dataset. Preprocessed
+                     features like age, cholesterol, and chest pain type. Built Logistic Regression and Random Forest
+                     models evaluated with accuracy, confusion matrix, and ROC curve.</p>
+                  <div class="project-card__tags">
+                     <span>Scikit-learn</span><span>Random Forest</span><span>ROC Curve</span><span>NumPy</span>
+                  </div>
+                  <div class="project-card__metric">
+                     <span class="metric-val">2 Models</span>
+                     <span class="metric-label">Compared</span>
+                  </div>
+               </article>
+
+               <article class="project-card reveal-up" data-category="ml">
+                  <div class="project-card__header">
+                     <div class="project-card__icon"><i class="ri-focus-3-line"></i></div>
+                     <div class="project-card__links">
+                        <a href="#" title="GitHub"><i class="ri-github-line"></i></a>
+                        <a href="#" title="Live Demo"><i class="ri-external-link-line"></i></a>
+                     </div>
+                  </div>
+                  <h3 class="project-card__title">Titanic Survival Prediction</h3>
+                  <p class="project-card__desc">Decision Tree classification model on the Titanic dataset. Preprocessed
+                     gender, age, and passenger class features, trained the model, and evaluated performance using
+                     accuracy score and confusion matrix.</p>
+                  <div class="project-card__tags">
+                     <span>Decision Tree</span><span>Scikit-learn</span><span>Python</span><span>Pandas</span>
+                  </div>
+                  <div class="project-card__metric">
+                     <span class="metric-val">Decision Tree</span>
+                     <span class="metric-label">Classifier</span>
+                  </div>
+               </article>
+
+            </div>
+         </div>
+      </section>
+
+      <!--==================== RESEARCH ====================-->
+      <section class="research section" id="research">
+         <div class="container">
+            <div class="section__header reveal-up">
+               <div class="section__tag">Publications</div>
+               <h2 class="section__title">Research <em>Work</em></h2>
+               <p class="section__subtitle">Peer-reviewed contributions to data science literature</p>
+            </div>
+            <div class="research__card reveal-up">
+               <div class="research__icon">
+                  <i class="ri-article-line"></i>
+               </div>
+               <div class="research__content">
+                  <div class="research__journal">TANZ Research Journal · Vol. 11, Issue 5 · May 2025 · pp. 234–243</div>
+                  <h3 class="research__title">Predictive Analytics in Stock Market: A Deep Learning Approach for
+                     Forecasting and Trend Analysis Using LSTM</h3>
+                  <p class="research__meta">Co-author &nbsp;·&nbsp; DOI: 10.6084/doi.25.11.5.TANZ220111</p>
+               </div>
+               <div class="research__actions">
+                  <span class="research__badge">Published</span>
+                  <a href="#" class="btn btn--outline btn--sm">View Paper <i class="ri-external-link-line"></i></a>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== EDUCATION ====================-->
+      <section class="education section" id="education">
+         <div class="container">
+            <div class="section__header reveal-up">
+               <div class="section__tag">Background</div>
+               <h2 class="section__title">Education &amp; <em>Certifications</em></h2>
+            </div>
+            <div class="education__grid">
+
+               <div class="edu__timeline reveal-left">
+                  <h3 class="edu__col-title">Degrees</h3>
+                  <div class="timeline__item">
+                     <div class="timeline__dot"></div>
+                     <div class="timeline__content">
+                        <span class="timeline__year">2025 – 2027</span>
+                        <h4 class="timeline__degree">M.Tech. Data Science</h4>
+                        <p class="timeline__school">MMCOE, Pune</p>
+                     </div>
+                  </div>
+                  <div class="timeline__item">
+                     <div class="timeline__dot"></div>
+                     <div class="timeline__content">
+                        <span class="timeline__year">2021 – 2025</span>
+                        <h4 class="timeline__degree">B.E. Computer Science</h4>
+                        <p class="timeline__school">DRGITR, Amravati</p>
+                     </div>
+                  </div>
+               </div>
+
+               <div class="edu__certs reveal-right">
+                  <h3 class="edu__col-title">Certifications</h3>
+                  <div class="cert__card">
+                     <div class="cert__icon"><i class="ri-bar-chart-box-line"></i></div>
+                     <div class="cert__info">
+                        <h4 class="cert__name">Data Analytics Masters 2025</h4>
+                        <span class="cert__date">Dec 2025</span>
+                     </div>
+                  </div>
+                  <div class="cert__card">
+                     <div class="cert__icon"><i class="ri-code-box-line"></i></div>
+                     <div class="cert__info">
+                        <h4 class="cert__name">Full Stack Web Development</h4>
+                        <span class="cert__date">Sept 2025</span>
+                     </div>
+                  </div>
+               </div>
+
+            </div>
+         </div>
+      </section>
+
+      <!--==================== CONTACT ====================-->
+      <section class="contact section" id="contact">
+         <div class="contact__container container grid">
+            <div class="contact__left reveal-left">
+               <div class="section__tag">Contact</div>
+               <h2 class="section__title">Let's <em>connect</em></h2>
+               <p class="contact__text">
+                  Whether you have a research opportunity, collaboration idea, or just want to talk data — my inbox is
+                  always open.
+               </p>
+               <div class="contact__links">
+                  <a href="mailto:prathameshsahastrabuddhe2003@gmail.com" class="contact-link">
+                     <div class="contact-link__icon"><i class="ri-mail-line"></i></div>
+                     <div>
+                        <strong>Email</strong>
+                        <span>prathameshsahastrabuddhe2003@gmail.com</span>
+                     </div>
+                  </a>
+                  <a href="tel:+918530344017" class="contact-link">
+                     <div class="contact-link__icon"><i class="ri-phone-line"></i></div>
+                     <div>
+                        <strong>Phone</strong>
+                        <span>+91 85303 44017</span>
+                     </div>
+                  </a>
+                  <a href="#" class="contact-link">
+                     <div class="contact-link__icon"><i class="ri-linkedin-box-line"></i></div>
+                     <div>
+                        <strong>LinkedIn</strong>
+                        <span>linkedin.com/in/prathamesh-s</span>
+                     </div>
+                  </a>
+                  <a href="#" class="contact-link">
+                     <div class="contact-link__icon"><i class="ri-github-line"></i></div>
+                     <div>
+                        <strong>GitHub</strong>
+                        <span>github.com/prathamesh-s</span>
+                     </div>
+                  </a>
+               </div>
+            </div>
+            <div class="contact__right reveal-right">
+               <form class="contact__form" id="contact-form">
+                  <div class="form__group">
+                     <label class="form__label">Name</label>
+                     <input type="text" class="form__input" placeholder="Your name" required>
+                  </div>
+                  <div class="form__group">
+                     <label class="form__label">Email</label>
+                     <input type="email" class="form__input" placeholder="your@email.com" required>
+                  </div>
+                  <div class="form__group">
+                     <label class="form__label">Subject</label>
+                     <input type="text" class="form__input" placeholder="What's this about?">
+                  </div>
+                  <div class="form__group">
+                     <label class="form__label">Message</label>
+                     <textarea class="form__textarea" rows="5" placeholder="Your message..." required></textarea>
+                  </div>
+                  <button type="submit" class="btn btn--primary btn--full">
+                     Send Message <i class="ri-send-plane-line"></i>
+                  </button>
+                  <div class="form__status" id="form-status"></div>
+               </form>
+            </div>
+         </div>
+      </section>
+
+   </main>
+
+   <!--==================== FOOTER ====================-->
+   <footer class="footer">
+      <div class="footer__container container">
+         <div class="footer__top">
+            <a href="#home" class="footer__logo">P<span>.S</span></a>
+            <p class="footer__tagline">Data Scientist in the making.</p>
+         </div>
+         <div class="footer__nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#research">Research</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+         </div>
+         <div class="footer__social">
+            <a href="#" title="GitHub"><i class="ri-github-line"></i></a>
+            <a href="#" title="LinkedIn"><i class="ri-linkedin-box-line"></i></a>
+            <a href="mailto:prathameshsahastrabuddhe2003@gmail.com" title="Email"><i class="ri-mail-line"></i></a>
+         </div>
+         <div class="footer__bottom">
+            <span>© 2025 Prathamesh Sahastrabuddhe. Crafted with curiosity.</span>
+         </div>
+      </div>
+   </footer>
+
+   <!--========== SCROLL UP ==========-->
+   <a href="#home" class="scroll-up" id="scroll-up" title="Back to top">
+      <i class="ri-arrow-up-line"></i>
+   </a>
+
+   <script src="index.js"></script>
+</body>
+
+</html>
